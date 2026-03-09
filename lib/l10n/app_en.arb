@@ -1,0 +1,240 @@
+{
+  "@@locale": "en",
+  "appName": "AyoSalat",
+  "home": "Home",
+  "schedule": "Schedule",
+  "qibla": "Qibla",
+  "duaDzikir": "Dua & Dhikr",
+  "settings": "Settings",
+
+  "nextPrayer": "Next Prayer",
+  "remaining": "remaining",
+  "fajr": "Fajr",
+  "dhuhr": "Dhuhr",
+  "asr": "Asr",
+  "maghrib": "Maghrib",
+  "isha": "Isha",
+  "sunrise": "Sunrise",
+  "imsak": "Imsak",
+
+  "prayerTimeArrived": "{prayerName} time has arrived",
+  "@prayerTimeArrived": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "prayerReminder": "Prayer Reminder",
+  "prayerReminderBody": "{prayerName} prayer in 15 minutes",
+  "@prayerReminderBody": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+
+  "statusNow": "Now",
+  "statusPassed": "Passed",
+  "statusUpcoming": "Upcoming",
+
+  "hadithToday": "Hadith of the Day",
+  "dailyVerse": "Daily Verse",
+
+  "ramadanMode": "RAMADAN MODE",
+  "countdownToIftar": "Iftar in",
+  "countdownToImsak": "Imsak in",
+  "iftar": "Iftar",
+
+  "settingsTitle": "Settings",
+  "prayerTimes": "Prayer Times",
+  "calculationMethod": "Calculation Method",
+  "madhab": "Madhab",
+  "notifications": "Notifications",
+  "notificationFor": "{prayerName} Notification",
+  "@notificationFor": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "testNotification": "Test Notification",
+  "testNotificationSent": "Test notification sent",
+  "testNotificationSubtitle": "Send a test notification",
+
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "Follow System",
+  "ramadanAutoMode": "Auto Ramadan Mode",
+  "ramadanAutoModeSubtitle": "Enable Ramadan theme during Ramadan month",
+
+  "language": "Language",
+  "languageId": "Bahasa Indonesia",
+  "languageEn": "English",
+
+  "location": "Location",
+  "currentLocation": "Current Location",
+  "changeLocation": "Change Location",
+  "useGpsLocation": "Use GPS Location",
+  "detecting": "Detecting...",
+  "detectingLocation": "Detecting GPS location...",
+  "orSearchCity": "or search city",
+  "searchCityHint": "Search city name...",
+  "cityNotFound": "City not found",
+  "locationChangedTo": "Location changed to {city}",
+  "@locationChangedTo": {
+    "placeholders": {
+      "city": { "type": "String" }
+    }
+  },
+  "reloadingLocation": "Reloading location...",
+
+  "about": "About",
+  "appVersion": "App Version",
+  "openSource": "Open Source",
+
+  "selectCalculationMethod": "Select Calculation Method",
+  "selectMadhab": "Select Madhab",
+  "selectTheme": "Select Theme",
+  "selectLanguage": "Select Language",
+
+  "loading": "Loading...",
+  "error": "Error",
+  "cannotLoadLocation": "Cannot load location",
+
+  "qiblaDirection": "Qibla Direction",
+  "qiblaBearing": "Bearing: {degrees}°",
+  "@qiblaBearing": {
+    "placeholders": {
+      "degrees": { "type": "String" }
+    }
+  },
+
+  "daily": "Daily",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+
+  "qiblaTitle": "Qibla Direction",
+  "qiblaInfo": "Info",
+  "qiblaFromLocation": "Qibla direction from your location",
+  "qiblaAligned": "Facing Qibla",
+  "qiblaAdjust": "Adjust direction",
+  "qiblaHowToTitle": "How to Use",
+  "qiblaHowToBody": "1. Make sure your device has a compass sensor\n\n2. Calibrate by moving the device in a figure-8 pattern\n\n3. Hold the device horizontally\n\n4. Rotate until the arrow points up\n\n5. That is the Qibla direction",
+  "qiblaUnderstood": "Got it",
+  "qiblaCompassError": "Compass sensor is unavailable or not calibrated",
+  "qiblaNoSensor": "Device does not have a compass sensor or is not calibrated",
+  "qiblaLocationError": "Failed to get location",
+  "retry": "Retry",
+
+  "scheduleTitle": "Prayer Schedule",
+  "scheduleDaily": "Daily",
+  "scheduleWeekly": "Weekly",
+  "scheduleMonthly": "Monthly",
+  "scheduleRamadan": "Ramadan",
+  "scheduleLoadError": "Failed to load schedule",
+  "scheduleLoadingLocation": "Loading location...",
+  "exportPdf": "Export PDF",
+  "shareSchedule": "Share schedule",
+  "backToToday": "Back to today",
+  "sharedFrom": "Shared from AyoSalat",
+  "andMoreDays": "... and {count} more days",
+  "@andMoreDays": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "scheduleMethod": "Method",
+  "day": "Day",
+  "date": "Date",
+  "breakFast": "Iftar",
+
+  "dua": "Dua",
+  "dzikir": "Dhikr",
+  "favorites": "Favorites",
+  "search": "Search",
+  "share": "Share",
+  "noFavorites": "No favorites yet",
+
+  "onboardingTitle": "Welcome to AyoSalat",
+  "onboardingSubtitle": "Initial setup so prayer schedule matches your location and preferences.",
+  "onboardingCalcMethod": "1) Calculation method",
+  "onboardingMadhab": "2) Madhab",
+  "onboardingLocation": "3) Location",
+  "onboardingLocationSub": "Auto-detect location for accurate prayer times",
+  "onboardingActivate": "Activate",
+  "onboardingNotification": "4) Prayer reminder notifications",
+  "onboardingNotificationSub": "Enable notifications (no adzan sound)",
+  "onboardingStart": "Start Using App",
+  "onboardingComplete": "Setup complete. Enjoy using AyoSalat!",
+  "locationUpdated": "Location updated successfully",
+
+  "dzikirCounter": "Dhikr Counter",
+  "dzikirEndSession": "End session",
+  "dzikirProgress": "Progress",
+  "dzikirCurrentPhrase": "Current Phrase",
+  "dzikirResetPhrase": "Reset Phrase?",
+  "dzikirResetConfirm": "Are you sure you want to reset the current phrase?",
+  "dzikirEndTitle": "End Session?",
+  "dzikirEndConfirm": "Are you sure you want to end this session?",
+  "dzikirComplete": "Dhikr Complete",
+  "dzikirExcellent": "Excellent!",
+  "dzikirCompleteMsg": "You have completed the dhikr program",
+  "dzikirTotalDhikr": "Total Dhikr:",
+  "dzikirTimeSpent": "Time Spent:",
+  "dzikirBackToPrograms": "Back to Programs",
+  "dzikirRepeat": "Repeat Program",
+  "dzikirStartProgram": "Start Program",
+  "cancel": "Cancel",
+  "reset": "Reset",
+  "end": "End",
+
+  "duaDetails": "Dua Details",
+  "duaTransliteration": "Transliteration",
+  "duaEnglishTranslation": "English Translation",
+  "duaIndonesianTranslation": "Indonesian Translation",
+  "duaSource": "Source",
+  "duaShare": "Share Dua",
+  "duaNoCategoryItems": "No duas in this category",
+
+  "duaCategories": "Categories",
+  "duaFavoritesTab": "Favorites",
+  "duaSearchHint": "Search dua...",
+  "duaNoResults": "No duas found",
+  "duaCountLabel": "{count} duas",
+  "@duaCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "duaRemoveFromFavorites": "Remove from favorites",
+  "duaAddToFavorites": "Add to favorites",
+
+  "dzikirTotalCount": "Total: {count} dhikr",
+  "@dzikirTotalCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "dzikirNoPhraseError": "Error: No phrase data",
+
+  "scheduleDailyTitle": "Daily Schedule",
+  "scheduleWeeklyTitle": "Weekly Schedule",
+  "scheduleMonthlyTitle": "Monthly Schedule",
+  "scheduleRamadanFullTitle": "Ramadan 30-Day Schedule",
+  "scheduleMethodLabel": "Method: {method} | Madhab: {madhab}",
+  "@scheduleMethodLabel": {
+    "placeholders": {
+      "method": { "type": "String" },
+      "madhab": { "type": "String" }
+    }
+  },
+  "schedulePdfShareText": "Prayer schedule PDF from AyoSalat",
+  "schedulePdfShareSubject": "AyoSalat Prayer Schedule (PDF)",
+  "scheduleShareSubject": "AyoSalat Prayer Schedule",
+  "scheduleRamadanYear": "Ramadan {year} AH",
+  "@scheduleRamadanYear": {
+    "placeholders": {
+      "year": { "type": "int" }
+    }
+  },
+  "noFavoriteDuas": "No favorite duas yet"
+}

@@ -1,0 +1,240 @@
+{
+  "@@locale": "id",
+  "appName": "AyoSalat",
+  "home": "Beranda",
+  "schedule": "Jadwal",
+  "qibla": "Kiblat",
+  "duaDzikir": "Doa & Dzikir",
+  "settings": "Pengaturan",
+
+  "nextPrayer": "Waktu Sholat Berikutnya",
+  "remaining": "lagi",
+  "fajr": "Subuh",
+  "dhuhr": "Dzuhur",
+  "asr": "Ashar",
+  "maghrib": "Maghrib",
+  "isha": "Isya",
+  "sunrise": "Syuruq",
+  "imsak": "Imsak",
+
+  "prayerTimeArrived": "Waktu {prayerName} telah tiba",
+  "@prayerTimeArrived": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "prayerReminder": "Pengingat Sholat",
+  "prayerReminderBody": "Sholat {prayerName} dalam 15 menit lagi",
+  "@prayerReminderBody": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+
+  "statusNow": "Sekarang",
+  "statusPassed": "Sudah lewat",
+  "statusUpcoming": "Akan datang",
+
+  "hadithToday": "Hadits Hari Ini",
+  "dailyVerse": "Ayat Harian",
+
+  "ramadanMode": "RAMADAN MODE",
+  "countdownToIftar": "Buka dalam",
+  "countdownToImsak": "Imsak dalam",
+  "iftar": "Berbuka",
+
+  "settingsTitle": "Pengaturan",
+  "prayerTimes": "Waktu Sholat",
+  "calculationMethod": "Metode Kalkulasi",
+  "madhab": "Mazhab",
+  "notifications": "Notifikasi",
+  "notificationFor": "Notifikasi {prayerName}",
+  "@notificationFor": {
+    "placeholders": {
+      "prayerName": { "type": "String" }
+    }
+  },
+  "testNotification": "Test Notifikasi",
+  "testNotificationSent": "Notifikasi test dikirim",
+  "testNotificationSubtitle": "Kirim notifikasi percobaan",
+
+  "appearance": "Tampilan",
+  "theme": "Tema",
+  "themeLight": "Terang",
+  "themeDark": "Gelap",
+  "themeSystem": "Ikuti Sistem",
+  "ramadanAutoMode": "Mode Ramadan Otomatis",
+  "ramadanAutoModeSubtitle": "Aktifkan tema Ramadan saat bulan Ramadan",
+
+  "language": "Bahasa",
+  "languageId": "Bahasa Indonesia",
+  "languageEn": "English",
+
+  "location": "Lokasi",
+  "currentLocation": "Lokasi Saat Ini",
+  "changeLocation": "Ubah Lokasi",
+  "useGpsLocation": "Gunakan Lokasi GPS",
+  "detecting": "Mendeteksi...",
+  "detectingLocation": "Mendeteksi lokasi GPS...",
+  "orSearchCity": "atau cari kota",
+  "searchCityHint": "Cari nama kota...",
+  "cityNotFound": "Kota tidak ditemukan",
+  "locationChangedTo": "Lokasi diubah ke {city}",
+  "@locationChangedTo": {
+    "placeholders": {
+      "city": { "type": "String" }
+    }
+  },
+  "reloadingLocation": "Memuat ulang lokasi...",
+
+  "about": "Tentang",
+  "appVersion": "Versi Aplikasi",
+  "openSource": "Open Source",
+
+  "selectCalculationMethod": "Pilih Metode Kalkulasi",
+  "selectMadhab": "Pilih Mazhab",
+  "selectTheme": "Pilih Tema",
+  "selectLanguage": "Pilih Bahasa",
+
+  "loading": "Memuat...",
+  "error": "Error",
+  "cannotLoadLocation": "Tidak dapat memuat lokasi",
+
+  "qiblaDirection": "Arah Kiblat",
+  "qiblaBearing": "Bearing: {degrees}°",
+  "@qiblaBearing": {
+    "placeholders": {
+      "degrees": { "type": "String" }
+    }
+  },
+
+  "daily": "Harian",
+  "weekly": "Mingguan",
+  "monthly": "Bulanan",
+
+  "qiblaTitle": "Arah Kiblat",
+  "qiblaInfo": "Informasi",
+  "qiblaFromLocation": "Arah Kiblat dari lokasi Anda",
+  "qiblaAligned": "Menghadap Kiblat",
+  "qiblaAdjust": "Sesuaikan arah",
+  "qiblaHowToTitle": "Cara Menggunakan",
+  "qiblaHowToBody": "1. Pastikan device Anda memiliki sensor kompas\n\n2. Kalibrasi kompas dengan menggerakkan device membentuk angka 8\n\n3. Pegang device secara horizontal\n\n4. Putar badan hingga panah menunjuk ke atas\n\n5. Arah tersebut adalah arah Kiblat",
+  "qiblaUnderstood": "Mengerti",
+  "qiblaCompassError": "Sensor kompas tidak tersedia atau tidak dikalibrasi dengan benar",
+  "qiblaNoSensor": "Device tidak memiliki sensor kompas atau belum dikalibrasi",
+  "qiblaLocationError": "Gagal mendapatkan lokasi",
+  "retry": "Coba Lagi",
+
+  "scheduleTitle": "Jadwal Sholat",
+  "scheduleDaily": "Harian",
+  "scheduleWeekly": "Mingguan",
+  "scheduleMonthly": "Bulanan",
+  "scheduleRamadan": "Ramadan",
+  "scheduleLoadError": "Gagal memuat jadwal",
+  "scheduleLoadingLocation": "Memuat lokasi...",
+  "exportPdf": "Export PDF",
+  "shareSchedule": "Bagikan jadwal",
+  "backToToday": "Kembali ke hari ini",
+  "sharedFrom": "Dibagikan dari AyoSalat",
+  "andMoreDays": "... dan {count} hari lainnya",
+  "@andMoreDays": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "scheduleMethod": "Metode",
+  "day": "Hari",
+  "date": "Tanggal",
+  "breakFast": "Buka",
+
+  "dua": "Doa",
+  "dzikir": "Dzikir",
+  "favorites": "Favorit",
+  "search": "Cari",
+  "share": "Bagikan",
+  "noFavorites": "Belum ada favorit",
+
+  "onboardingTitle": "Selamat Datang di AyoSalat",
+  "onboardingSubtitle": "Setup awal agar jadwal sholat sesuai lokasi dan preferensi Anda.",
+  "onboardingCalcMethod": "1) Metode kalkulasi",
+  "onboardingMadhab": "2) Mazhab",
+  "onboardingLocation": "3) Lokasi",
+  "onboardingLocationSub": "Deteksi otomatis lokasi untuk akurasi waktu sholat",
+  "onboardingActivate": "Aktifkan",
+  "onboardingNotification": "4) Notifikasi pengingat sholat",
+  "onboardingNotificationSub": "Aktifkan notifikasi (tanpa suara adzan)",
+  "onboardingStart": "Mulai Pakai Aplikasi",
+  "onboardingComplete": "Onboarding selesai. Selamat menggunakan AyoSalat!",
+  "locationUpdated": "Lokasi berhasil diperbarui",
+
+  "dzikirCounter": "Penghitung Dzikir",
+  "dzikirEndSession": "Akhiri sesi",
+  "dzikirProgress": "Progress",
+  "dzikirCurrentPhrase": "Kalimat Saat Ini",
+  "dzikirResetPhrase": "Reset Kalimat?",
+  "dzikirResetConfirm": "Apakah Anda yakin ingin mereset kalimat ini?",
+  "dzikirEndTitle": "Akhiri Sesi?",
+  "dzikirEndConfirm": "Apakah Anda yakin ingin mengakhiri sesi ini?",
+  "dzikirComplete": "Dzikir Selesai",
+  "dzikirExcellent": "Luar Biasa!",
+  "dzikirCompleteMsg": "Anda telah menyelesaikan program dzikir",
+  "dzikirTotalDhikr": "Total Dzikir:",
+  "dzikirTimeSpent": "Waktu:",
+  "dzikirBackToPrograms": "Kembali ke Program",
+  "dzikirRepeat": "Ulangi Program",
+  "dzikirStartProgram": "Mulai Program",
+  "cancel": "Batal",
+  "reset": "Reset",
+  "end": "Akhiri",
+
+  "duaDetails": "Detail Doa",
+  "duaTransliteration": "Transliterasi",
+  "duaEnglishTranslation": "Terjemahan Bahasa Inggris",
+  "duaIndonesianTranslation": "Terjemahan Bahasa Indonesia",
+  "duaSource": "Sumber",
+  "duaShare": "Bagikan Doa",
+  "duaNoCategoryItems": "Tidak ada doa di kategori ini",
+
+  "duaCategories": "Kategori",
+  "duaFavoritesTab": "Favorit",
+  "duaSearchHint": "Cari doa...",
+  "duaNoResults": "Doa tidak ditemukan",
+  "duaCountLabel": "{count} doa",
+  "@duaCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "duaRemoveFromFavorites": "Hapus dari favorit",
+  "duaAddToFavorites": "Tambah ke favorit",
+
+  "dzikirTotalCount": "Total: {count} dzikir",
+  "@dzikirTotalCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "dzikirNoPhraseError": "Error: Data kalimat tidak ada",
+
+  "scheduleDailyTitle": "Jadwal Harian",
+  "scheduleWeeklyTitle": "Jadwal Mingguan",
+  "scheduleMonthlyTitle": "Jadwal Bulanan",
+  "scheduleRamadanFullTitle": "Jadwal Ramadan 30 Hari",
+  "scheduleMethodLabel": "Metode: {method} | Mazhab: {madhab}",
+  "@scheduleMethodLabel": {
+    "placeholders": {
+      "method": { "type": "String" },
+      "madhab": { "type": "String" }
+    }
+  },
+  "schedulePdfShareText": "Jadwal sholat PDF dari AyoSalat",
+  "schedulePdfShareSubject": "Jadwal Sholat AyoSalat (PDF)",
+  "scheduleShareSubject": "Jadwal Sholat AyoSalat",
+  "scheduleRamadanYear": "Ramadan {year} H",
+  "@scheduleRamadanYear": {
+    "placeholders": {
+      "year": { "type": "int" }
+    }
+  },
+  "noFavoriteDuas": "Belum ada doa favorit"
+}
